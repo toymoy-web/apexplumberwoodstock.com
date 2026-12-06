@@ -243,14 +243,14 @@
 </footer>
 <script>
 (function(){
-  var btn = document.getElementById('hamburgerBtn');
-  var menu = document.getElementById('mobileMenu');
-  if(!btn || !menu) return;
-  btn.addEventListener('click', function(){
-    var open = menu.classList.toggle('open');
-    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    document.documentElement.style.overflow = open ? 'hidden' : '';
-  });
+ var btn = document.getElementById('hamburgerBtn');
+ var menu = document.getElementById('mobileMenu');
+ if(!btn || !menu) return;
+ btn.addEventListener('click', function(){
+ var open = menu.classList.toggle('open');
+ btn.setAttribute('aria-expanded', open? 'true' : 'false');
+ document.documentElement.style.overflow = open? 'hidden' : '';
+ });
 })();
 </script>
 </body>
